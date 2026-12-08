@@ -18,3 +18,6 @@ o.undofile = true
 o.clipboard = "unnamedplus"
 o.splitright = true
 o.splitbelow = true
+o.wrap = false
+o.sidescrolloff = 8
+
