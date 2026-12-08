@@ -9,7 +9,7 @@ A lightweight, modular, and fast Neovim configuration built with [lazy.nvim](htt
 - **Completion:** Blazing fast auto-completion using `blink.cmp`.
 - **Syntax Highlighting:** Robust tree-sitter integration.
 - **Fuzzy Finding:** `telescope.nvim` for fast file navigation, searching, and diagnostics.
-- **UI & Theme:** `tokyonight.nvim`, `lualine.nvim`, `gitsigns.nvim`, `which-key.nvim`, and context-aware commenting via `nvim-ts-context-commentstring`.
+- **UI & Theme:** `tokyonight.nvim`, `lualine.nvim`, `gitsigns.nvim`, `which-key.nvim`, context-aware commenting via `nvim-ts-context-commentstring`, and `lazygit.nvim` integration.
 
 ---
 
@@ -27,6 +27,7 @@ nvim/
         ├── colorscheme.lua
         ├── comment.lua
         ├── completion.lua
+        ├── lazygit.lua
         ├── lsp.lua
         ├── telescope.lua
         ├── treesitter.lua
@@ -42,6 +43,7 @@ nvim/
 | `<leader>pv` | Normal | File explorer (`Ex`) |
 | `<leader>w` | Normal | Save file |
 | `<leader>/` | Normal / Visual | Toggle comment |
+| `<leader>gg` | Normal | Open LazyGit |
 | `<Esc>` | Normal | Clear search highlight |
 | `<leader>ff` | Normal | Telescope: Find files |
 | `<leader>fg` | Normal | Telescope: Live grep |
