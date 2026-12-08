@@ -1,0 +1,14 @@
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor leftovers
+*.swp
+*.swo
+*~
+
+# Local-only files
+.env
+*.local
+secrets.lua
